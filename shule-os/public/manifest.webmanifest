@@ -1,0 +1,27 @@
+{
+  "name": "Shule OS — the learning operating system",
+  "short_name": "Shule OS",
+  "description": "Kiswahili/English offline-first tutor, mastery graph and teacher copilot for Tanzanian secondary schools.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0b3d2e",
+  "background_color": "#f6f8f7",
+  "lang": "sw",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
